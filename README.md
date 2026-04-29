@@ -18,7 +18,7 @@ This project analyzes IPL cricket data using Python, SQL, and Power BI.
 IPL Matches & Deliveries dataset
 
 ##  Dashboard
-(Add screenshots here)
+For the Please view Main Power Bi pbix File
 
 ##  Author
 Suyash
